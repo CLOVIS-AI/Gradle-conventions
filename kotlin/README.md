@@ -2,10 +2,21 @@
 
 ## Base
 
-> Plugin ID: `dev.opensavvy.conventions.kotlin`
+> Plugin ID: `dev.opensavvy.conventions.kotlin.base`
 
 - Applies the [Kotlin Multiplatform plugin](https://plugins.gradle.org/plugin/org.jetbrains.kotlin.multiplatform)
 - Configures the Power Assert plugin
+
+## JVM
+
+> Plugin ID: `dev.opensavvy.conventions.kotlin.jvm`
+
+- Applies the [Kotlin JVM plugin](https://plugins.gradle.org/plugin/org.jetbrains.kotlin.jvm)
+- Configures the Power Assert plugin
+- Enables sources JAR generation
+- Configures Maven publishing for the JVM library component when `maven-publish` is applied
+- Configures Dokka to include `README.md` when Dokka is applied
+- Registers `jvmTest` task as an alias for `test`
 
 ## Library
 

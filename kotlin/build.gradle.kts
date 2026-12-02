@@ -2,6 +2,7 @@
 plugins {
 	id("dev.opensavvy.conventions.meta.base")
 	id("dev.opensavvy.conventions.meta.plugin")
+	alias(libs.plugins.testBalloon)
 }
 
 dependencies {
@@ -15,6 +16,8 @@ dependencies {
 	implementation(libs.gradle.dokka.mkdocs)
 	implementation(libs.gradle.kover)
 	compileOnly(gradleKotlinDsl())
+
+	testImplementation(libs.prepared.testBalloon)
 }
 
 gradlePlugin {
@@ -22,6 +25,10 @@ gradlePlugin {
 		create("kotlinBase") {
 			id = "dev.opensavvy.conventions.kotlin.base"
 			implementationClass = "dev.opensavvy.conventions.kotlin.KotlinBasePlugin"
+		}
+		create("kotlinJvm") {
+			id = "dev.opensavvy.conventions.kotlin.jvm"
+			implementationClass = "dev.opensavvy.conventions.kotlin.KotlinJvmPlugin"
 		}
 		create("kotlinInternal") {
 			id = "dev.opensavvy.conventions.kotlin.internal"
