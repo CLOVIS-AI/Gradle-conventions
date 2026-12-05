@@ -15,12 +15,14 @@ import java.net.URI
 
 class OpenSavvyPluginPlugin : Plugin<Project> {
 
-	// The Kotlin version displayed by './gradlew --version'
+	// Must match the Kotlin version displayed by './gradlew --version'
 	private val targetedKotlin = "2.3.0"
 
 	// https://gitlab.com/opensavvy/groundwork/prepared/-/releases
-	private val prepared = "2.6.0"
+	private val prepared = "2.7.0"
 
+	// The minimum version supported for running Gradle itself
+	// https://docs.gradle.org/current/userguide/compatibility.html#java_runtime
 	private val javaCompatibility = 17
 
 	override fun apply(target: Project) {

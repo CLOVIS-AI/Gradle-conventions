@@ -2,7 +2,6 @@ plugins {
 	alias(opensavvyConventions.plugins.base)
 	alias(opensavvyConventions.plugins.kotlin.application)
 	alias(shared.plugins.compose.compiler)
-	alias(shared.plugins.compose.multiplatform)
 }
 
 kotlin {
@@ -17,7 +16,7 @@ kotlin {
 	sourceSets.commonMain.dependencies {
 		implementation(project(":core"))
 
-		implementation(compose.runtime)
+		implementation(shared.compose.runtime)
 	}
 
 	sourceSets.commonTest.dependencies {

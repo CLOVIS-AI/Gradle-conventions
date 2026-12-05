@@ -1,15 +1,15 @@
 [versions]
-kotlin = "2.4.21"              # https://kotlinlang.org/docs/releases.html#release-details
+kotlin = "2.5.0"               # https://kotlinlang.org/docs/releases.html#release-details
 
 compose = "1.12.2"             # https://github.com/JetBrains/compose-multiplatform/releases
 
 testBalloon = "1.2.0"          # https://github.com/infix-de/testBalloon/releases
 
-prepared = "2.6.0"             # https://prepared.opensavvy.dev/news/index.html
+prepared = "2.7.0"             # https://prepared.opensavvy.dev/news/index.html
 
-dokka = "2.2.0"                # https://github.com/Kotlin/dokka/releases
+dokka = "2.3.0"                # https://github.com/Kotlin/dokka/releases
 
-dokka-mkdocs = "0.6.3"         # https://dokka-mkdocs.opensavvy.dev/news/index.html
+dokka-mkdocs = "0.6.4"         # https://dokka-mkdocs.opensavvy.dev/news/index.html
 
 foojayResolver = "1.0.0"       # https://github.com/gradle/foojay-toolchains/tags
 
@@ -24,7 +24,6 @@ tapmoc = "0.5.0"               # https://github.com/GradleUp/tapmoc/releases
 [plugins]
 kotlin = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
-compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
 testBalloon = { id = "de.infix.testBalloon", version.ref = "testBalloon" }
 tapmoc = { id = "com.gradleup.tapmoc", version.ref = "tapmoc" }
 
@@ -37,5 +36,7 @@ gradle-kover = { module = "org.jetbrains.kotlinx:kover-gradle-plugin", version.r
 gradle-nmcp = { module = "com.gradleup.nmcp:nmcp", version.ref = "nmcp" }
 gradle-tapmoc = { module = "com.gradleup.tapmoc:com.gradleup.tapmoc.gradle.plugin", version.ref = "tapmoc" }
 prepared-testBalloon = { module = "dev.opensavvy.prepared:runner-testballoon", version.ref = "prepared" }
+
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose" }
 
 [bundles]
